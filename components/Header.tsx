@@ -62,7 +62,7 @@ export function Header() {
           <Image src="/images/fpc-lockup.png" alt="FPC Wichita" width={2048} height={409} priority />
         </Link>
         <nav className="desktop-nav-v2" aria-label="Primary navigation">
-          {nav.map(([label, href]) => { const active = pathname === href || (href !== "/" && pathname.startsWith(`${href}/`)); return <Link className={active ? "is-active" : ""} aria-current={active ? "page" : undefined} key={href} href={href}>{label}</Link>; })}
+          {nav.map(([label, href]) => { const active = pathname === href || pathname.startsWith(`${href}/`); return <Link className={active ? "is-active" : ""} aria-current={active ? "page" : undefined} key={href} href={href}>{label}</Link>; })}
         </nav>
         <Link className="header-plan" href="/visit"><span>Plan your visit</span><b aria-hidden="true">↗</b></Link>
         <button
