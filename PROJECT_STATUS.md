@@ -1,30 +1,43 @@
-# Project Status
+# FPC Wichita V2 — Project Status
 
 ## Included
 
-- Original FPC-specific warm editorial visual system with radiating-circle/revival motion language
-- Responsive homepage and primary information architecture
-- Centralized current service schedule and church configuration
-- Current official YouTube RSS integration with future-entry filtering
-- Visit, Connect, Watch, Events, Prayer, Home Bible Study, Give, About, Leadership, Beliefs, UPCI, Contact, Spanish, Privacy
-- Typed event model with automatic expired-event filtering
-- Server-side submission endpoint with Zod validation, honeypot, payload limit, origin checks, basic rate limiting, optional Supabase persistence and Resend notifications
-- Metadata, JSON-LD Church schema, sitemap, robots, manifest, security headers
-- Keyboard-oriented mobile dialog with Escape, focus trap, focus return, reduced-motion support
-- Official FPC campus/worship assets from the current public site
-- VERIFIED_CONTENT.md source-of-truth audit
+- Complete visual/UX rebuild of V1 rather than incremental styling
+- Supplied official FPC Wichita logo system integrated into navigation, footer, brand motion, favicon, and app icon treatment
+- Cinematic current-service hero with resilient local fallback
+- Conversion-oriented first-visit sequence focused on reducing uncertainty before asking for commitment
+- Dynamic next-service countdown in America/Chicago
+- Centralized Sunday/Wednesday schedule
+- Sticky Worship / The Word / Prayer visual sequence
+- Scroll reveals and controlled parallax with `prefers-reduced-motion` support
+- Current public FPC social moments and direct post links
+- Current official YouTube RSS Watch experience with future-video filtering
+- Visitor, Connect, Watch, Events, Prayer, Home Bible Study, Give, About, Leadership, Beliefs, UPCI, Contact, Español, Privacy, and 404 routes
+- FPC app pathways for Apple and Google Play
+- Current Pushpay giving route
+- Server-side form endpoint with Zod validation, payload limit, honeypot, origin checks, basic rate limiting, optional Supabase persistence, and optional Resend notification
+- Unique route metadata, Church JSON-LD, sitemap, robots, manifest, favicon/app icon, security headers
+- Keyboard-trapped mobile menu with Escape-to-close and focus return
+- `VERIFIED_CONTENT.md` factual source ledger
+- `AUDIT_AND_REBUILD.md` documenting why V1 was rejected and how V2 addresses it
 
-## Intentionally gated before public launch
+## Deliberately omitted rather than guessed
 
-- Exact parking/entrance instructions
-- Per-service kids details
-- Accessibility specifics
-- Transportation help
-- Full ministry roster/leaders
-- Independent Spanish worship schedule
-- Event CMS/CCB integration
-- Leadership bios/approved portraits
-- Final doctrinal wording approved by church leadership
-- Production Supabase/Resend secrets
+- Exact parking lane/visitor-space instructions
+- Exact entrance-door guidance
+- Exact service duration
+- Per-service children's check-in details
+- Transportation/ride claims
+- Detailed property accessibility claims
+- Independent Spanish-service schedule beyond currently verified in-service translation
+- Unapproved leadership biographies
+- Unverified one-off event dates
 
-No facts in those categories are silently invented.
+## Before replacing production
+
+1. Install dependencies.
+2. Run `npm run typecheck`, `npm run lint`, and `npm run build`.
+3. Configure a real form destination (Supabase recommended; Resend may also be configured).
+4. Deploy to a Vercel preview URL and test every CTA/form on mobile and desktop.
+5. Run Lighthouse and keyboard/reduced-motion tests.
+6. Replace remote service thumbnails with approved original-resolution FPC photography whenever the church supplies it; `content/media.ts` is designed for this swap.

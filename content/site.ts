@@ -28,9 +28,15 @@ export const site = {
     instagram: "https://www.instagram.com/fpcwichita/",
     youtube: "https://www.youtube.com/@FPCWichitaKS",
   },
+  app: {
+    apple: "https://apps.apple.com/us/app/fpcwichita/id6462248299",
+    google: "https://play.google.com/store/apps/details?id=io.pushpay.fpcwichita",
+  },
   giveUrl: "https://ppay.co/5Tj31ez1L5Q",
   directionsUrl:
     "https://www.google.com/maps/dir/?api=1&destination=1755+E+MacArthur+Rd,+Wichita,+KS+67216",
+  mapEmbedUrl:
+    "https://www.google.com/maps?q=1755+E+MacArthur+Rd,+Wichita,+KS+67216&output=embed",
   languages: ["English", "Spanish translation", "French translation"],
   services: [
     { id: "sun-am", label: "Sunday Morning", day: 0, time: "10:00 AM", hour: 10, minute: 0, language: "English" },

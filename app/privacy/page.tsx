@@ -1,8 +1,14 @@
 import { PageHero } from "@/components/PageHero";
-import { Section } from "@/components/Section";
+import { site } from "@/content/site";
+import { createPageMetadata } from "@/lib/metadata";
 
-export const metadata = { title: "Privacy" };
+export const metadata = createPageMetadata('Privacy', 'How FPC Wichita handles information submitted through visitor, prayer, Bible Study, and contact forms.', '/privacy');
 
 export default function PrivacyPage() {
-  return <><PageHero eyebrow="Privacy" title="Handle people’s information with care." text="This project minimizes form data, keeps submission processing server-side, and separates prayer requests from general visitor workflows at the content-model level."/><Section><div className="two-col-copy"><div><h2>Before launch</h2><p>FPC should publish a church-approved privacy notice covering form retention, staff access, prayer request visibility, email/text follow-up, analytics, embedded media, and deletion requests.</p></div><div><h2>Technical posture</h2><p>Public forms include validation, a honeypot, payload limits, basic rate limiting, origin checks, and configurable server-side storage. Never expose Supabase service-role or transactional email keys to the browser.</p></div></div></Section></>;
+  return (
+    <>
+      <PageHero eyebrow="Privacy" title="Your information should be handled with care." text="This notice explains the website’s intended handling of visitor, contact, Bible Study, and prayer form information." />
+      <section className="privacy-v2"><div className="page-wrap privacy-grid-v2"><article data-reveal><h2>What we collect</h2><p>Information you choose to submit through Plan Your Visit, Prayer, Home Bible Study, or Contact forms, such as your name, contact information, household notes, prayer request, or questions.</p></article><article data-reveal><h2>Why we use it</h2><p>To respond to your request, prepare for a visit, coordinate a Bible Study, pray with you, or answer a question. Prayer requests are treated according to the privacy level you select.</p></article><article data-reveal><h2>Service providers</h2><p>The website may use hosting, secure database, transactional email, embedded map, video, giving, and analytics providers to operate the site and related ministry workflows.</p></article><article data-reveal><h2>Your choices</h2><p>You can choose how much information to submit. For questions about information you previously submitted, contact the church office at <a href={`tel:${site.phone}`}>{site.phone}</a>.</p></article></div></section>
+    </>
+  );
 }

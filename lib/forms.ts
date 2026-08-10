@@ -70,6 +70,14 @@ export async function persistSubmission(submission: Submission) {
   const url = process.env.SUPABASE_URL;
   const key = process.env.SUPABASE_SERVICE_ROLE_KEY;
   const table = process.env.SUPABASE_SUBMISSIONS_TABLE || "fpc_submissions";
+  const resendKey = process.env.RESEND_API_KEY;
+  const to = process.env.SUBMISSION_TO_EMAIL;
+  const hasStorage = Boolean(url && key);
+  const hasEmail = Boolean(resendKey && to);
+
+  if (!hasStorage && !hasEmail && process.env.NODE_ENV === "production") {
+    throw new Error("No production submission destination is configured");
+  }
 
   if (url && key) {
     const response = await fetch(`${url}/rest/v1/${table}`, {
@@ -84,25 +92,27 @@ export async function persistSubmission(submission: Submission) {
       cache: "no-store",
     });
     if (!response.ok) throw new Error(`Submission storage failed (${response.status})`);
-  } else if (process.env.NODE_ENV === "production") {
-    throw new Error("Submission storage is not configured");
-  } else {
+  } else if (process.env.NODE_ENV !== "production") {
     console.info(`[dev submission] ${submission.formType}`);
   }
 
-  const resendKey = process.env.RESEND_API_KEY;
-  const to = process.env.SUBMISSION_TO_EMAIL;
   if (resendKey && to) {
-    await fetch("https://api.resend.com/emails", {
+    const { website: _honeypot, ...safeSubmission } = submission;
+    const text = hasStorage
+      ? `A new ${submission.formType} submission was received. Review the secure submissions store for the full request.`
+      : `A new ${submission.formType} submission was received. No database storage is configured, so the submitted details are included below.\n\n${JSON.stringify(safeSubmission, null, 2)}`;
+
+    const response = await fetch("https://api.resend.com/emails", {
       method: "POST",
       headers: { Authorization: `Bearer ${resendKey}`, "Content-Type": "application/json" },
       body: JSON.stringify({
         from: process.env.SUBMISSION_FROM_EMAIL || "FPC Wichita Website <onboarding@resend.dev>",
         to: [to],
         subject: `New FPC website ${submission.formType} submission`,
-        text: `A new ${submission.formType} submission was received. Review the secure submissions store for details.`,
+        text,
       }),
       cache: "no-store",
-    }).catch(() => undefined);
+    });
+    if (!response.ok && !hasStorage) throw new Error(`Submission email failed (${response.status})`);
   }
 }

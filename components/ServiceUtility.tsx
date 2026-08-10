@@ -1,17 +1,16 @@
 import Link from "next/link";
-import { getNextService } from "@/lib/next-service";
 import { site } from "@/content/site";
 
 export function ServiceUtility() {
-  const next = getNextService();
   return (
-    <section className="service-utility" aria-label="Service information">
-      <div className="page-wrap service-grid">
-        <div><span>Next service</span><strong>{next.when} · {next.time}</strong></div>
-        <div><span>Location</span><strong>1755 E MacArthur Rd</strong></div>
-        <div><span>Languages</span><strong>Spanish + French translation</strong></div>
-        <div><span>Questions?</span><strong><a href={`tel:${site.phone}`}>{site.phone}</a></strong></div>
-        <Link className="service-arrow" href="/visit" aria-label="Plan your visit">↗</Link>
+    <section className="service-utility-v2" id="sunday" aria-label="Service times">
+      <div className="page-wrap service-utility-grid">
+        <div className="service-utility-title" data-reveal><span className="micro-label">This Sunday</span><h2>Know before you go.</h2></div>
+        <div className="service-fact" data-reveal><span>01</span><small>Morning</small><strong>10:00 AM</strong></div>
+        <div className="service-fact" data-reveal><span>02</span><small>Evening</small><strong>6:00 PM</strong></div>
+        <div className="service-fact" data-reveal><span>03</span><small>Location</small><strong>1755 E MacArthur Rd</strong></div>
+        <div className="service-fact" data-reveal><span>04</span><small>Translation</small><strong>Spanish + French</strong></div>
+        <Link href="/visit" className="service-utility-action" data-reveal><span>Make Sunday easier</span><b>Plan my visit ↗</b></Link>
       </div>
     </section>
   );
