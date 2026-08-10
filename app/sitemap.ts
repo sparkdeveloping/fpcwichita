@@ -1,0 +1,2 @@
+import type { MetadataRoute } from "next";
+export default function sitemap(): MetadataRoute.Sitemap { const base=process.env.NEXT_PUBLIC_SITE_URL||"https://fpcwichita.org"; const routes=["","/visit","/connect","/watch","/events","/prayer","/bible-study","/give","/about","/about/leadership","/about/beliefs","/about/upci","/contact","/privacy","/es"]; return routes.map(route=>({url:`${base}${route}`,changeFrequency:route==="/events"||route==="/watch"?"daily":"monthly",priority:route===""?1:0.7})); }

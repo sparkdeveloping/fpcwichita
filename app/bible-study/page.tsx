@@ -1,0 +1,5 @@
+import { PageHero } from "@/components/PageHero";
+import { SmartForm } from "@/components/Form";
+import { Section } from "@/components/Section";
+export const metadata = { title: "Home Bible Study" };
+export default function BibleStudyPage(){return <><PageHero eyebrow="Home Bible Study" title="Open the Bible. Ask real questions." text="FPC offers a free Home Bible Study for people in the Greater Wichita area."/><Section><div className="two-col-copy"><div><h2>What is a Home Bible Study?</h2><p>A teacher meets with you to study Scripture in the comfort of home. You do not need to already understand the Bible, and the request does not commit you to church membership.</p></div><div><h2>What happens next?</h2><p>Send your contact preference and general availability. The church can contact you to coordinate the details.</p></div></div></Section><Section eyebrow="Request a study" title="Start with a conversation."><div className="form-layout"><div><p className="large-copy">The current FPC site specifically offers this to the Greater Wichita area.</p></div><SmartForm kind="bible-study"/></div></Section></>}
