@@ -9,7 +9,7 @@ export function Footer() {
         <div className="footer-brand-v2">
           <Image src="/images/fpc-lockup.png" alt="FPC Wichita" width={2048} height={409} />
           <p>{site.address.full}<br /><a href={`tel:${site.phone}`}>{site.phone}</a></p>
-          <p className="footer-schedule-v2">{servicesText()}<br />In-service Spanish + French translation</p>
+          <p className="footer-schedule-v2">{servicesText()}<br />In-service Spanish + French + Swahili translation</p>
         </div>
         <div className="footer-nav-v2">
           <div><span className="micro-label">Visit</span><Link href="/visit">Plan Your Visit</Link><a href={site.directionsUrl}>Directions ↗</a><Link href="/contact">Contact</Link></div>

@@ -9,7 +9,7 @@ export function ServiceUtility() {
         <div className="service-fact" data-reveal><span>01</span><small>Morning</small><strong>10:00 AM</strong></div>
         <div className="service-fact" data-reveal><span>02</span><small>Evening</small><strong>6:00 PM</strong></div>
         <div className="service-fact" data-reveal><span>03</span><small>Location</small><strong>1755 E MacArthur Rd</strong></div>
-        <div className="service-fact" data-reveal><span>04</span><small>Translation</small><strong>Spanish + French</strong></div>
+        <div className="service-fact" data-reveal><span>04</span><small>Translation</small><strong>Spanish + French + Swahili</strong></div>
         <Link href="/visit" className="service-utility-action" data-reveal><span>Make Sunday easier</span><b>Plan my visit ↗</b></Link>
       </div>
     </section>

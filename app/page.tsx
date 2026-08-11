@@ -26,17 +26,17 @@ export default async function Home() {
             <article data-reveal>
               <span>01</span>
               <h3>I don’t know anyone.</h3>
-              <p>That's okay! FPC emphasizes warm greetings and desires and desires to connected with guests.</p>
+              <p>That's okay! FPC emphasizes warm greetings and desires to connected with guests.</p>
             </article>
             <article data-reveal>
               <span>02</span>
               <h3>What can I expect?</h3>
-              <p>Warm greetings and the word of God, something the online services, no in person services.</p>
+              <p>Warm greetings and the Word of God.</p>
             </article>
             <article data-reveal>
               <span>03</span>
               <h3>When is service?</h3>
-              <p>Sunday services are at 10:00 AM and 6:00 PM at 1755 E MacArthur Road, with Spanish and French in-service translation.</p>
+              <p>Sunday services are at 10:00 AM and 6:00 PM, Wednesday service is at 7:00 PM, all at 1755 E MacArthur Road, with Spanish, French and Swahili in-service translation.</p>
             </article>
           </div>
           <div className="visitor-next-card"><NextServiceCard /></div>

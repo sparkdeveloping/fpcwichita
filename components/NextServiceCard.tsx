@@ -64,7 +64,7 @@ export function NextServiceCard() {
       </div>
       <div className="next-service-meta">
         <span>1755 E MacArthur Rd</span>
-        <span>Spanish + French translation</span>
+        <span>Spanish + French + Swahili translation</span>
       </div>
       <Link href="/visit" className="arrow-link">Plan your first visit <span aria-hidden="true">↗</span></Link>
     </div>
