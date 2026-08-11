@@ -122,7 +122,7 @@ export default async function Home() {
       <section className="final-invite-v2">
         <div className="page-wrap final-invite-v2-grid">
           <div data-reveal><p className="eyebrow">This Sunday</p><h2>There’s room<br />for you.</h2></div>
-          <div className="final-invite-details" data-reveal><p><strong>10:00 AM + 6:00 PM</strong><br />{site.address.full}</p><p>Spanish + French in-service translation</p><Link className="button button-fire" href="/visit">Plan my first visit</Link><a href={site.directionsUrl}>Get directions ↗</a></div>
+          <div className="final-invite-details" data-reveal><p><strong>10:00 AM + 6:00 PM</strong><br />{site.address.full}</p><p>Spanish + French + Swahili in-service translation</p><Link className="button button-fire" href="/visit">Plan my first visit</Link><a href={site.directionsUrl}>Get directions ↗</a></div>
         </div>
       </section>
     </>
