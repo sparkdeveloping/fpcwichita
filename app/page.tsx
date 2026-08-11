@@ -30,12 +30,12 @@ export default async function Home() {
             </article>
             <article data-reveal>
               <span>02</span>
-              <h3>I don’t know what to expect.</h3>
+              <h3>What can I expect?</h3>
               <p>Watch a real service first. See the room, hear the preaching, and arrive already familiar with the atmosphere.</p>
             </article>
             <article data-reveal>
               <span>03</span>
-              <h3>I just need the basics.</h3>
+              <h3>When is service?</h3>
               <p>Sunday services are at 10:00 AM and 6:00 PM at 1755 E MacArthur Road, with Spanish and French in-service translation.</p>
             </article>
           </div>
