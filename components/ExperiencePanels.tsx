@@ -2,7 +2,7 @@ import { RemoteMedia } from "@/components/RemoteMedia";
 import { media } from "@/content/media";
 
 const panels = [
-  { key: "worship", number: "01", word: "WORSHIP", sub: "Not a performance to observe. A room participating together.", media: media.worship },
+  { key: "worship", number: "01", word: "WORSHIP", sub: "Not a performance to observe.\nA room fellowshipping together.", media: media.worship },
   { key: "word", number: "02", word: "THE WORD", sub: "Apostolic preaching and Bible teaching remain central to the life of FPC.", media: media.word },
   { key: "prayer", number: "03", word: "PRAYER", sub: "Prayer is not a footer link here. It is part of the church’s public life and spiritual response.", media: media.camp },
 ];
