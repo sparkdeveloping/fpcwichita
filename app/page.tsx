@@ -26,7 +26,7 @@ export default async function Home() {
             <article data-reveal>
               <span>01</span>
               <h3>I don’t know anyone.</h3>
-              <p>That is okay. FPC’s own visitor language emphasizes warm greetings and a church that wants to stay connected with guests.</p>
+              <p>That's okay! FPC emphasizes warm greetings and desires and desires to connected with guests.</p>
             </article>
             <article data-reveal>
               <span>02</span>
