@@ -31,7 +31,7 @@ export default async function Home() {
             <article data-reveal>
               <span>02</span>
               <h3>What can I expect?</h3>
-              <p>Watch a real service first. See the room, hear the preaching, and arrive already familiar with the atmosphere.</p>
+              <p>Warm greetings and the word of God, something the online services, no in person services.</p>
             </article>
             <article data-reveal>
               <span>03</span>
